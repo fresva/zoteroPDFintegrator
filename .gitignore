@@ -1,0 +1,27 @@
+# Credentials
+.env
+
+# Cache
+zotero_cache.db
+
+# Generated output
+zotero_mapping_*.csv
+phase1_log.txt
+phase2_log.txt
+phase2_results_*.csv
+unmapped_pdfs/*
+!unmapped_pdfs/.gitkeep
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
